@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SEO Analytics Dashboard | 6-Month Growth Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-left">
+      <div class="badge">SEO Case Study</div>
+      <h1 class="site-title">E-Commerce SEO<br/><span class="highlight">Turnaround</span></h1>
+      <p class="site-subtitle">6-Month Organic Growth Analysis · Aug 2024 – Jan 2025</p>
+    </div>
+    <div class="header-right">
+      <div class="kpi-row">
+        <div class="kpi-card" data-animate="159">
+          <span class="kpi-value" id="kpi-traffic">+0%</span>
+          <span class="kpi-label">Organic Traffic</span>
+        </div>
+        <div class="kpi-card" data-animate="182">
+          <span class="kpi-value" id="kpi-revenue">+0%</span>
+          <span class="kpi-label">Organic Revenue</span>
+        </div>
+        <div class="kpi-card" data-animate="217">
+          <span class="kpi-value" id="kpi-keywords">+0%</span>
+          <span class="kpi-label">Top-10 Keywords</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- NAV TABS -->
+<nav class="tab-nav">
+  <button class="tab-btn active" data-tab="overview">Overview</button>
+  <button class="tab-btn" data-tab="technical">Technical SEO</button>
+  <button class="tab-btn" data-tab="keywords">Keywords</button>
+  <button class="tab-btn" data-tab="content">Content</button>
+  <button class="tab-btn" data-tab="authority">Authority</button>
+</nav>
+
+<!-- CONTENT PANELS -->
+<main class="dashboard">
+
+  <!-- OVERVIEW TAB -->
+  <section class="tab-panel active" id="tab-overview">
+    <div class="section-header">
+      <h2>Organic Traffic Growth</h2>
+      <p>Monthly organic sessions with key intervention markers. Each spike corresponds to a deliberate strategic action.</p>
+    </div>
+    <div class="card card-full">
+      <div class="chart-controls">
+        <span class="legend-item"><span class="dot dot-line"></span> Sessions</span>
+        <span class="legend-item intervention" data-color="#f59e0b">▲ Technical Fix</span>
+        <span class="legend-item intervention" data-color="#10b981">▲ Content Strategy</span>
+        <span class="legend-item intervention" data-color="#6366f1">▲ Link Building</span>
+      </div>
+      <div class="chart-wrap">
+        <canvas id="trafficChart" height="280"></canvas>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <h3 class="card-title">CTR Improvement by Page Type</h3>
+        <p class="card-desc">Click-through rate before vs. after optimization</p>
+        <div class="chart-wrap">
+          <canvas id="ctrChart" height="240"></canvas>
+        </div>
+      </div>
+      <div class="card">
+        <h3 class="card-title">Revenue Impact</h3>
+        <p class="card-desc">Organic channel contribution</p>
+        <div class="impact-grid">
+          <div class="impact-item">
+            <div class="impact-label">Monthly Organic Revenue</div>
+            <div class="impact-compare">
+              <div class="impact-before">$42,000 <span>Before</span></div>
+              <div class="impact-arrow">→</div>
+              <div class="impact-after">$118,500 <span>After</span></div>
+            </div>
+            <div class="impact-badge">+182% ↑</div>
+          </div>
+          <div class="impact-item">
+            <div class="impact-label">Conversion Rate</div>
+            <div class="impact-compare">
+              <div class="impact-before">1.8% <span>Before</span></div>
+              <div class="impact-arrow">→</div>
+              <div class="impact-after">2.6% <span>After</span></div>
+            </div>
+            <div class="impact-badge">+44% ↑</div>
+          </div>
+          <div class="impact-item">
+            <div class="impact-label">Est. Additional Monthly Revenue</div>
+            <div class="impact-after large">$76,500</div>
+            <div class="impact-badge">from SEO alone</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL TAB -->
+  <section class="tab-panel" id="tab-technical">
+    <div class="section-header">
+      <h2>Core Web Vitals Optimization</h2>
+      <p>Google's page experience metrics — all moved from "Poor" to "Good" after technical audit and implementation.</p>
+    </div>
+    <div class="vitals-grid" id="vitalsGrid"></div>
+
+    <div class="card card-full">
+      <h3 class="card-title">Before vs. After: Visual Comparison</h3>
+      <div class="chart-wrap">
+        <canvas id="vitalsChart" height="260"></canvas>
+      </div>
+    </div>
+
+    <div class="card card-full">
+      <h3 class="card-title">What I Fixed</h3>
+      <div class="fixes-grid">
+        <div class="fix-item">
+          <div class="fix-icon">⚡</div>
+          <div class="fix-content">
+            <strong>Image Optimization</strong>
+            <p>Converted 800+ images to WebP, added lazy loading, implemented responsive srcset — reduced avg image size by 73%</p>
+          </div>
+        </div>
+        <div class="fix-item">
+          <div class="fix-icon">🧱</div>
+          <div class="fix-content">
+            <strong>CLS Elimination</strong>
+            <p>Added explicit width/height to all media, fixed dynamic ad injection, stabilized font loading with font-display: swap</p>
+          </div>
+        </div>
+        <div class="fix-item">
+          <div class="fix-icon">📦</div>
+          <div class="fix-content">
+            <strong>JavaScript Reduction</strong>
+            <p>Removed 3 unused tracking scripts, deferred non-critical JS, reduced TBT from 620ms to 120ms</p>
+          </div>
+        </div>
+        <div class="fix-item">
+          <div class="fix-icon">🗺️</div>
+          <div class="fix-content">
+            <strong>Crawlability Audit</strong>
+            <p>Fixed 312 broken internal links, consolidated 47 redirect chains, updated sitemap with 1,200+ priority URLs</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEYWORDS TAB -->
+  <section class="tab-panel" id="tab-keywords">
+    <div class="section-header">
+      <h2>Keyword Ranking Movement</h2>
+      <p>Position improvements across target keyword set — lower position = better ranking.</p>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <h3 class="card-title">Ranking Distribution</h3>
+        <p class="card-desc">How keywords are distributed across SERP positions</p>
+        <div class="chart-wrap">
+          <canvas id="rankingsChart" height="260"></canvas>
+        </div>
+      </div>
+      <div class="card">
+        <h3 class="card-title">Distribution Change</h3>
+        <div class="ranking-breakdown" id="rankingBreakdown"></div>
+      </div>
+    </div>
+
+    <div class="card card-full">
+      <h3 class="card-title">Top 8 Keyword Wins</h3>
+      <p class="card-desc">Sorted by search volume × position improvement impact</p>
+      <div class="keywords-table" id="keywordsTable"></div>
+    </div>
+  </section>
+
+  <!-- CONTENT TAB -->
+  <section class="tab-panel" id="tab-content">
+    <div class="section-header">
+      <h2>Content Strategy Performance</h2>
+      <p>Topic cluster approach: pillar pages + supporting articles drove 65% of total traffic growth.</p>
+    </div>
+
+    <div class="card card-full">
+      <h3 class="card-title">Top Performing Content</h3>
+      <div class="content-table" id="contentTable"></div>
+    </div>
+
+    <div class="card card-full">
+      <h3 class="card-title">My Content Framework</h3>
+      <div class="framework-steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <strong>Intent Mapping</strong>
+            <p>Classified 500+ keywords by search intent (informational/commercial/transactional) to align content type</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <strong>Topic Clustering</strong>
+            <p>Built 6 pillar pages with 4–8 supporting articles each, creating clear topical authority signals</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <strong>SERP Gap Analysis</strong>
+            <p>Identified 38 high-volume queries with weak top-10 competition — prioritized these for quick wins</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <strong>On-Page Optimization</strong>
+            <p>Rewrote title tags, meta descriptions, and H-tag structure for 120+ existing pages — avg CTR +2.4pp</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTHORITY TAB -->
+  <section class="tab-panel" id="tab-authority">
+    <div class="section-header">
+      <h2>Domain Authority & Backlink Growth</h2>
+      <p>Structured outreach program targeting editorial links from industry publications.</p>
+    </div>
+
+    <div class="card card-full">
+      <div class="chart-wrap">
+        <canvas id="daChart" height="280"></canvas>
+      </div>
+    </div>
+
+    <div class="three-col">
+      <div class="card stat-card">
+        <div class="stat-num">+54%</div>
+        <div class="stat-label">DA Score Growth</div>
+        <div class="stat-sub">28 → 43 over 6 months</div>
+      </div>
+      <div class="card stat-card">
+        <div class="stat-num">2,170</div>
+        <div class="stat-label">New Backlinks Acquired</div>
+        <div class="stat-sub">via outreach + digital PR</div>
+      </div>
+      <div class="card stat-card">
+        <div class="stat-num">47</div>
+        <div class="stat-label">Referring Domains Added</div>
+        <div class="stat-sub">avg DR 58 quality links</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Built by <strong>[Your Name]</strong> · SEO & Data Analytics</span>
+    <span>Data: Google Search Console + Ahrefs + Screaming Frog · Jan 2025</span>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
